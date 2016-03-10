@@ -2,7 +2,18 @@ Welcome to the dojo wiki!
 
 ## Digicel CoderDojo
 
-[Syllabus]
+
+[[About Us]]
+
+[[Syllabus]]
+
+[[Schedule]]
+
+[[Students]]
+
+[[Mentors]]
+
+
 
 
 
