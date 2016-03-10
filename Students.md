@@ -1,0 +1,1 @@
+We currently have 10 students of whom consists of 5-12 year olds. 
