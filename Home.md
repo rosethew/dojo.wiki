@@ -1,3 +1,8 @@
 Welcome to the dojo wiki!
 
-### Digicel CoderDojo
+## Digicel CoderDojo
+
+[Syllabus]
+
+
+
