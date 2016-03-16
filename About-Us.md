@@ -5,3 +5,5 @@ Digicel CoderDojo; a first of its kind in Samoa, is a programming class for youn
 Check out our Press Releases by clicking on the following links:
 
 [CoderDojo comes to Samoa](http://www.sobserver.ws/en/24_01_2016/local/1579/CoderDojo-comes-to-Samoa.htm)
+
+[Young Samoans embrace the future](http://www.sobserver.ws/en/19_01_2016/local/1370/Young-Samoans-embrace-the-future.htm)
